@@ -3,443 +3,410 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RegistraME V-Pro · Gestión escolar completa</title>
-  <meta name="description" content="RegistraME V-Pro: asistencia, planeamiento, bitácora, informe SEA y alertas tempranas en una sola plataforma para tu institución educativa.">
+  <title>RegistraME · Seguimiento académico para docentes de Costa Rica</title>
+  <meta name="description" content="Asistencia, calificación por rubros, alertas tempranas, Mi Aula, Informe SEA e Informe al Hogar en una sola plataforma. Pruébelo gratis 4 días, sin tarjeta.">
+  <meta property="og:title" content="RegistraME · Su aula, en un solo lugar">
+  <meta property="og:description" content="Asistencia, rubros, alertas tempranas e informes MEP desde la PC, el celular o la tablet. Demo gratis 4 días.">
+  <meta property="og:image" content="assets/app-inicio.webp">
+  <meta name="theme-color" content="#B4573A">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23C96442'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,sans-serif' font-weight='800' font-size='13' fill='white'%3ERM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23B4573A'/%3E%3Cpath d='M6.5 12.5l3.5 3.5 7.5-8' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 </head>
 <body>
 
-  <!-- NAV -->
-  <header class="nav">
-    <div class="container nav-inner">
-      <a href="#inicio" class="brand">
-        <span class="brand-mark">RM</span>
-        <span class="brand-name">RegistraME<sup class="brand-pro">PRO</sup></span>
-      </a>
-      <nav class="nav-links" aria-label="Principal">
-        <a href="#como-empezar">Cómo empezar</a>
-        <a href="#funciones">Funciones</a>
-        <a href="#planes">Planes</a>
-        <a href="#galeria">Galería</a>
-        <a href="#tutoriales">Tutoriales</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="nav-cta">
-        <a class="btn btn-ghost" href="https://registra-me.vercel.app" target="_blank" rel="noopener">Acceder</a>
-        <a class="btn btn-primary" href="#planes">Probar demo</a>
-      </div>
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+<!-- ============ 1 · BARRA SUPERIOR ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#inicio" class="brand" aria-label="RegistraME, inicio">
+      <span class="brand-mk"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span>
+      <span class="brand-tx">Registra<b>ME</b></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <a href="#funciones">Funciones</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#planes">Planes</a>
+      <a href="#videos">Videos</a>
+      <a href="#preguntas">Preguntas</a>
+      <a class="btn btn-ghost nav-mob-only" href="https://registra-me.vercel.app" target="_blank" rel="noopener">Acceder</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://registra-me.vercel.app" target="_blank" rel="noopener">Acceder</a>
+      <a class="btn btn-pri" href="#solicitar">Probar gratis 4 días</a>
     </div>
-  </header>
-
-  <main id="inicio">
-
-    <!-- HERO -->
-    <section class="hero">
-      <div class="container">
-        <h1 class="dock-title">El control total de tu <em>aula</em>.</h1>
-        <div class="hero-pill">
-          <span class="pill">RegistraME V-Pro · Gestión escolar</span>
-        </div>
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="lede">Asistencia, planeamiento, bitácora, informe SEA, alertas tempranas y administración — todo tu centro educativo en una sola plataforma, lista para usar.</p>
-            <div class="hero-cta">
-              <a class="btn btn-primary btn-lg" href="https://wa.me/50671023115?text=Hola%20Ing.%20Nelson%2C%20quiero%20probar%20la%20demo%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">
-                Probar demo gratis
-              </a>
-              <a class="btn btn-ghost btn-lg" href="#funciones">Explorar funciones</a>
-            </div>
-            <p class="hero-note">Demo de 3 días · Sin tarjeta · Soporte directo por WhatsApp</p>
-
-            <div class="countdown" data-countdown="2026-10-19T00:00:00">
-              <p class="countdown-label">La promoción de lanzamiento termina en</p>
-              <div class="countdown-cards">
-                <div class="cd-card"><span class="cd-num" data-unit="dias">0</span><span class="cd-unit">Días</span></div>
-                <div class="cd-card"><span class="cd-num" data-unit="horas">0</span><span class="cd-unit">Horas</span></div>
-                <div class="cd-card"><span class="cd-num" data-unit="minutos">0</span><span class="cd-unit">Min</span></div>
-                <div class="cd-card"><span class="cd-num" data-unit="segundos">0</span><span class="cd-unit">Seg</span></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="browser">
-              <div class="browser-bar">
-                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                <span class="browser-url">registra-me.vercel.app</span>
-              </div>
-              <img src="assets/shot-dashboard.png" alt="Dashboard de RegistraME V-Pro" loading="eager">
-            </div>
-            <div class="hero-chip chip-1">
-              <span class="chip-icon chip-green"></span>
-              Asistencia 96%
-            </div>
-            <div class="hero-chip chip-2">
-              <span class="chip-icon chip-red"></span>
-              Alerta pendiente
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-          <span>Asistencia</span><i>•</i>
-          <span>Planeamiento</span><i>•</i>
-          <span>Bitácora</span><i>•</i>
-          <span>Informe SEA</span><i>•</i>
-          <span>Alertas Tempranas</span><i>•</i>
-          <span>Mi Aula</span><i>•</i>
-          <span>Horarios</span><i>•</i>
-          <span>Informe al Hogar</span><i>•</i>
-          <span>Asistencia</span><i>•</i>
-          <span>Planeamiento</span><i>•</i>
-          <span>Bitácora</span><i>•</i>
-          <span>Informe SEA</span><i>•</i>
-          <span>Alertas Tempranas</span><i>•</i>
-          <span>Mi Aula</span><i>•</i>
-          <span>Horarios</span><i>•</i>
-          <span>Informe al Hogar</span><i>•</i>
-        </div>
-      </div>
-    </section>
-
-    <!-- CÓMO EMPEZAR -->
-    <section class="section" id="como-empezar">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Cómo empezar</span>
-          <h2>Tres pasos hacia tu aula digital.</h2>
-        </div>
-        <div class="steps">
-          <article class="step" data-reveal="left">
-            <span class="step-num">01</span>
-            <h3>Solicita tu demo</h3>
-            <p>Escríbenos por WhatsApp y en minutos te creamos tu acceso de prueba por 3 días, sin tarjeta ni compromiso.</p>
-          </article>
-          <article class="step" data-reveal="right">
-            <span class="step-num">02</span>
-            <h3>Explora la plataforma</h3>
-            <p>Registra tu institución, secciones y materias. Prueba la matriz de asistencia, la bitácora y los informes con datos reales.</p>
-          </article>
-          <article class="step" data-reveal="left">
-            <span class="step-num">03</span>
-            <h3>Activa tu plan</h3>
-            <p>Cuando tomes la decisión, elegís la licencia a tu medida (1 año, 3 años o vitalicio) y seguimos dándote soporte directo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- FUNCIONES -->
-    <section class="section section-alt" id="funciones">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Funciones</span>
-          <h2>En serio útil, todos los días.</h2>
-          <p class="section-sub">Cada módulo resuelve una tarea real del docente y del administrador de tu centro educativo.</p>
-        </div>
-        <div class="features">
-          <article class="feature" data-reveal="left">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg></span>
-            <h3>Dashboard e indicadores</h3>
-            <p>Panel de control con el resumen de tus secciones, instituciones y % de asistencia calculado en tiempo real desde tu base de datos.</p>
-          </article>
-          <article class="feature" data-reveal="up">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M9 15l2 2 4-4"/></svg></span>
-            <h3>Matriz de Asistencia</h3>
-            <p>Pase de lista por sección y materia con rango de fechas: porcentaje de asistencia y lecciones por día al instante.</p>
-          </article>
-          <article class="feature" data-reveal="right">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
-            <h3>Planeamiento y rubros</h3>
-            <p>Asignaturas con rubros y porcentajes configurados por materia para mantener tu planeamiento al día.</p>
-          </article>
-          <article class="feature" data-reveal="left">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span>
-            <h3>Bitácora de Incidencias</h3>
-            <p>Registra incidencias individuales o grupales con estados pendiente/cerrado, buscador por estudiante y sección.</p>
-          </article>
-          <article class="feature" data-reveal="up">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7"/><path d="M14 10l8-8"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></span>
-            <h3>Informe SEA e Informe al Hogar</h3>
-            <p>Documentos oficiales emitidos automáticamente en PDF con el historial de asistencia de cada estudiante.</p>
-          </article>
-          <article class="feature" data-reveal="right">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
-            <h3>Alertas Tempranas</h3>
-            <p>La plataforma te recuerda los pases de lista pendientes y señala casos con baja asistencia para actuar a tiempo.</p>
-          </article>
-          <article class="feature" data-reveal="left">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
-            <h3>Mi Aula y Horarios</h3>
-            <p>Bloques horarios por institución, sección y materia con lecciones por día y período de vigencia.</p>
-          </article>
-          <article class="feature" data-reveal="up">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M17 11l2 2 4-4"/></svg></span>
-            <h3>Administración de usuarios</h3>
-            <p>Genera accesos para tu equipo con planes Demo, 1 año, 3 años o Vitalicio y controla la vigencia de cada licencia.</p>
-          </article>
-          <article class="feature" data-reveal="right">
-            <span class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span>
-            <h3>Ayuda y soporte</h3>
-            <p>Atención humana y directa por WhatsApp y correo, de manos del desarrollador de la plataforma.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PLANES -->
-    <section class="section" id="planes">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Planes y licencias</span>
-          <h2>Un plan para cada institución.</h2>
-          <p class="section-sub">Comienza gratis con la demo. Aquí se solicitan los accesos; el administrador te genera tu cuenta al momento.</p>
-        </div>
-        <div class="plans">
-          <article class="plan">
-            <span class="plan-tag">Demo</span>
-            <h3>Prueba gratuita</h3>
-            <p class="plan-price">₡0<span>/ 3 días</span></p>
-            <ul>
-              <li>Acceso completo a la plataforma</li>
-              <li>1 institución de prueba</li>
-              <li>Secciones y materias ilimitadas</li>
-              <li>Soporte por WhatsApp</li>
-            </ul>
-            <a class="btn btn-ghost" href="https://wa.me/50671023115?text=Quiero%20la%20demo%20gratis%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">Solicitar demo</a>
-          </article>
-          <article class="plan">
-            <span class="plan-tag">Anual</span>
-            <h3>Licencia de 1 año</h3>
-            <p class="plan-price">₡15.000<span>/ año</span></p>
-            <ul>
-              <li>Todo lo de la plataforma Pro</li>
-              <li>Vigencia de 365 días renovable</li>
-              <li>Accesos para tu equipo docente</li>
-              <li>Soporte prioritario</li>
-            </ul>
-            <a class="btn btn-ghost" href="https://wa.me/50671023115?text=Quiero%20activar%20la%20licencia%20de%201%20a%C3%B1o%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">Elegir 1 año</a>
-          </article>
-          <article class="plan plan-featured">
-            <span class="plan-tag">Recomendado</span>
-            <h3>Licencia de 3 años</h3>
-            <p class="plan-price">₡30.000<span>/ 3 años</span></p>
-            <ul>
-              <li>Todo lo del plan de 1 año</li>
-              <li>Ahorro equivalente a 1 año</li>
-              <li>Actualizaciones incluidas</li>
-              <li>Capacitación inicial incluida</li>
-            </ul>
-            <a class="btn btn-primary" href="https://wa.me/50671023115?text=Quiero%20activar%20la%20licencia%20de%203%20a%C3%B1os%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">Elegir 3 años</a>
-          </article>
-          <article class="plan">
-            <span class="plan-tag">Pago único</span>
-            <h3>Vitalicio</h3>
-            <p class="plan-price">₡75.000<span>/ único</span></p>
-            <ul>
-              <li>Licencia de por vida sin renovaciones</li>
-              <li>Actualizaciones de la plataforma</li>
-              <li>Soporte continuo al administrador</li>
-              <li>Mejor valor a largo plazo</li>
-            </ul>
-            <a class="btn btn-ghost" href="https://wa.me/50671023115?text=Quiero%20activar%20la%20licencia%20vitalicia%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">Elegir vitalicio</a>
-          </article>
-        </div>
-        <p class="plans-note">¿Necesitas un plan institucional a medida o varias instituciones? Escríbenos y armamos una propuesta.</p>
-      </div>
-    </section>
-
-    <!-- GALERÍA -->
-    <section class="section section-alt" id="galeria">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Galería</span>
-          <h2>Así se ve RegistraME en acción.</h2>
-          <p class="section-sub">Capturas de la plataforma real, con datos reales de instituciones de prueba.</p>
-        </div>
-        <div class="stream" aria-label="Corredor de capturas de la plataforma">
-          <div class="stream-scene">
-            <div class="stream-world"></div>
-          </div>
-        </div>
-        <p class="stream-hint">Haz clic en cualquier captura para verla a tamaño completo</p>
-      </div>
-    </section>
-
-    <!-- TUTORIALES -->
-    <section class="section" id="tutoriales">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Tutoriales</span>
-          <h2>Aprende el flujo de trabajo.</h2>
-        </div>
-        <div class="tutorials">
-          <article class="tutorial">
-            <span class="tutorial-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-            </span>
-            <h3>Primeros pasos en RegistraME</h3>
-            <p>Desde tu acceso hasta tu primera sección creada.</p>
-            <span class="tutorial-badge">Guía</span>
-          </article>
-          <article class="tutorial">
-            <span class="tutorial-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l2 3v15H6V6z"/><path d="M9 12l2 2 4-4"/></svg>
-            </span>
-            <h3>Registrar y consultar asistencia</h3>
-            <p>Pase de lista diario y porcentajes por período.</p>
-            <span class="tutorial-badge">Guía</span>
-          </article>
-          <article class="tutorial">
-            <span class="tutorial-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>
-            </span>
-            <h3>Registrar una incidencia</h3>
-            <p>Bitácora individual y grupal con estados y seguimiento.</p>
-            <span class="tutorial-badge">Guía</span>
-          </article>
-          <article class="tutorial">
-            <span class="tutorial-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            </span>
-            <h3>Emitir Informe al Hogar</h3>
-            <p>Descarga el PDF oficial de asistencia por estudiante.</p>
-            <span class="tutorial-badge">Guía</span>
-          </article>
-        </div>
-        <div class="video-cta">
-          <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=p-VClzvsoZ8" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            Ver video presentación
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="section section-alt" id="faq">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">FAQ</span>
-          <h2>Antes de empezar, lo más preguntado.</h2>
-        </div>
-        <div class="faq">
-          <details class="faq-item">
-            <summary>¿Cómo obtengo la demo gratis?</summary>
-            <p>Elígi el botón "Solicitar demo" o escríbenos por WhatsApp. El administrador te genera tu usuario y clave en minutos y te indica cómo ingresar.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Necesito instalar algo?</summary>
-            <p>No. RegistraME funciona 100% desde el navegador en computadora, tablet o celular. Solo necesitas tu acceso y conexión a internet.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Puedo registrar varias instituciones?</summary>
-            <p>Sí. La plataforma permite administrar varias instituciones y secciones desde una misma cuenta, ideal para docentes y administradores.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Los informes son documentos oficiales?</summary>
-            <p>Sí. El informe SEA y el Informe al Hogar se generan automáticamente en PDF con membrete de la plataforma, listos para imprimir o enviar.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Qué pasa cuando vence mi plan?</summary>
-            <p>Te avisamos antes de la vigencia de tu licencia. Puedes renovar de manera sencilla por WhatsApp sin perder tus datos, que se conservan.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Cómo contacto al soporte?</summary>
-            <p>Por WhatsApp al +506 7102 3115 o por correo a nelson.rmontalvan@gmail.com. Te atendemos directamente, sin bots.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA FINAL -->
-    <section class="section cta-final">
-      <div class="container">
-        <h2>¿Listo para digitalizar tu aula?</h2>
-        <p>Comienza tu demo gratuita hoy y mira la diferencia en menos de 5 minutos.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary btn-lg" href="https://wa.me/50671023115?text=Quiero%20la%20demo%20gratis%20de%20RegistraME%20V-Pro" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            Solicitar demo por WhatsApp
-          </a>
-          <a class="btn btn-ghost btn-lg" href="https://registra-me.vercel.app" target="_blank" rel="noopener">Entrar a la plataforma</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="#inicio" class="brand">
-          <span class="brand-mark">RM</span>
-          <span class="brand-name">RegistraME<sup class="brand-pro">PRO</sup></span>
-        </a>
-        <p>La plataforma de gestión escolar que pone el control de tu aula en tus manos.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Producto</h4>
-        <a href="#como-empezar">Cómo empezar</a>
-        <a href="#funciones">Funciones</a>
-        <a href="#planes">Planes</a>
-        <a href="#galeria">Galería</a>
-      </div>
-      <div class="footer-col">
-        <h4>Recursos</h4>
-        <a href="#tutoriales">Tutoriales</a>
-        <a href="#faq">Preguntas frecuentes</a>
-        <a href="https://registra-me.vercel.app" target="_blank" rel="noopener">Acceso a la plataforma</a>
-        <a href="https://www.youtube.com/watch?v=p-VClzvsoZ8" target="_blank" rel="noopener">Video presentación</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contacto</h4>
-        <a class="contact-link" href="https://wa.me/50671023115" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-          +506 7102 3115
-        </a>
-        <a class="contact-link" href="mailto:nelson.rmontalvan@gmail.com">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
-          nelson.rmontalvan@gmail.com
-        </a>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <p>© 2026 RegistraME Platform. Desarrollado con altos estándares de calidad.</p>
-      <p class="footer-credit">Desarrollado por <strong>Ing. Nelson Rodríguez Montalván</strong></p>
-    </div>
-  </footer>
-
-  <a class="wa-float" href="https://wa.me/50671023115?text=Hola%20Ing.%20Nelson%2C%20quiero%20informaci%C3%B3n%20sobre%20RegistraME%20V-Pro" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-    </svg>
-    <span class="wa-label">¿Hablamos?</span>
-  </a>
-
-  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Vista previa de captura">
-    <button class="lightbox-close" aria-label="Cerrar">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-        <path d="M18 6 6 18M6 6l12 12"/>
-      </svg>
-    </button>
-    <figure class="lightbox-body">
-      <img class="lightbox-img" src="" alt="">
-      <figcaption class="lightbox-cap"></figcaption>
-    </figure>
+    <button class="nav-tg" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
+</header>
 
-  <div class="bottom-fade" aria-hidden="true"></div>
+<main id="inicio">
 
-  <script src="app.js"></script>
+<!-- ============ 2 · PORTADA LIVE DEMO ============ -->
+<section class="hero">
+  <canvas class="hero-net" id="heroNet" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="pill-new">Nuevo · Versión 5.6</span>
+      <h1>El seguimiento académico de su aula, <em>en un solo lugar.</em></h1>
+      <p class="lead">Pase lista, califique por rubros, reciba alertas tempranas y genere el Informe SEA y el Informe al Hogar sin plantillas de Excel.</p>
+      <div class="hero-dev">
+        Úselo <span class="rot" id="devRot"><span>en la PC</span><span>en el celular</span><span>en la tablet</span></span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-pri btn-lg" href="#solicitar">Probar gratis 4 días</a>
+        <a class="btn btn-ghost btn-lg" href="#videos"><svg class="ic" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Ver cómo funciona</a>
+      </div>
+      <p class="hero-note">Sin tarjeta · Sin instalar nada · Hecho en Costa Rica para el MEP</p>
+    </div>
+
+    <!-- Demo viva -->
+    <div class="live" aria-label="Demostración animada de RegistraME">
+      <div class="live-bar"><i></i><i></i><i></i><span>registra-me.vercel.app</span></div>
+      <div class="live-body">
+        <aside class="live-side">
+          <b class="ls-on" data-ls="0">Asistencia</b><b data-ls="1">Evaluación</b><b data-ls="2">Rendimiento</b><b>Mi Aula</b><b>Informe SEA</b>
+        </aside>
+        <div class="live-main">
+          <!-- escena 0: asistencia -->
+          <div class="scene on" data-scene="0">
+            <div class="sc-head"><span>Lista del día · 8-2 · Matemática</span><em id="lvPres">Presentes 0/5</em></div>
+            <ul class="lv-list" id="lvList"></ul>
+          </div>
+          <!-- escena 1: calificar -->
+          <div class="scene" data-scene="1">
+            <div class="sc-head"><span>Cotidiano · Resolución de problemas</span><em>Valor 5 %</em></div>
+            <ul class="lv-grade" id="lvGrade"></ul>
+          </div>
+          <!-- escena 2: rendimiento -->
+          <div class="scene" data-scene="2">
+            <div class="sc-head"><span>Rendimiento · Valeria Mora</span><em>II Periodo</em></div>
+            <div class="lv-kpis">
+              <div><small>Nota proyectada</small><b id="lvNota">0</b></div>
+              <div><small>Asistencia real</small><b>96 %</b></div>
+            </div>
+            <div class="lv-bars" id="lvBars">
+              <div><span>Cotidiano</span><i style="--w:88%"></i></div>
+              <div><span>Tareas</span><i style="--w:92%"></i></div>
+              <div><span>Pruebas</span><i style="--w:81%"></i></div>
+              <div><span>Asistencia</span><i style="--w:96%"></i></div>
+            </div>
+          </div>
+          <div class="lv-toast" id="lvToast">✓ Notas guardadas</div>
+        </div>
+      </div>
+      <div class="live-cursor" id="lvCursor" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 · EL DOLOR ============ -->
+<section class="sec pain">
+  <div class="wrap pain-in" data-rv>
+    <div>
+      <span class="kick">¿Le suena?</span>
+      <h2>¿Todavía califica con plantillas de Excel?</h2>
+      <p>Una fórmula rota y el promedio de todo el grupo cambia sin que nadie lo note. Archivos por sección, por materia y por periodo, y al final hay que pasarlo todo al SEA a mano.</p>
+      <ul class="pain-list">
+        <li>Fórmulas que se rompen y notas que no cuadran.</li>
+        <li>Un archivo distinto para cada grupo y cada periodo.</li>
+        <li>Asistencia en cuaderno y luego otra vez en la compu.</li>
+        <li>Horas armando informes para la familia y la dirección.</li>
+      </ul>
+    </div>
+    <div class="pain-vs">
+      <div class="xl">
+        <div class="xl-row xl-h"><span>Estudiante</span><span>Cot.</span><span>Tar.</span><span>Nota</span></div>
+        <div class="xl-row"><span>Andrés R.</span><span>4,2</span><span>8,5</span><span>78,4</span></div>
+        <div class="xl-row"><span>Camila V.</span><span>4,8</span><span>9,0</span><span class="err">#¡REF!</span></div>
+        <div class="xl-row"><span>Diego M.</span><span>3,9</span><span>—</span><span class="err">#¡REF!</span></div>
+        <div class="xl-tag">1 error · 32 notas afectadas</div>
+      </div>
+      <div class="rm-ok">
+        <div class="rm-seal"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></div>
+        <b>Con RegistraME</b>
+        <span>Usted registra. El sistema calcula, valida los máximos y guarda.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 · FUNCIONES ============ -->
+<section class="sec sec-alt" id="funciones">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <span class="kick">Funciones</span>
+      <h2>Todo lo que usted hace en el aula, ordenado.</h2>
+      <p>Organizado por lo que el docente hace cada día, no por menús.</p>
+    </div>
+
+    <div class="tabs" role="tablist" data-rv>
+      <button role="tab" class="tab on" data-tab="evaluar">Evaluar</button>
+      <button role="tab" class="tab" data-tab="asistencia">Asistencia</button>
+      <button role="tab" class="tab" data-tab="seguimiento">Seguimiento</button>
+      <button role="tab" class="tab" data-tab="aula">Mi Aula</button>
+      <button role="tab" class="tab" data-tab="informes">Informes</button>
+    </div>
+
+    <div class="panels">
+      <article class="panel on" data-panel="evaluar">
+        <div class="panel-tx">
+          <h3>Calificar por rubros, como pide el MEP</h3>
+          <ul class="ck">
+            <li><b>Rubros con su porcentaje</b> por materia: Cotidiano, Tareas, Pruebas, Proyectos (solo si la materia lo pide) y Asistencia, que se calcula sola.</li>
+            <li><b>Cotidiano por niveles 0–3</b> con botón "Nivel a todos".</li>
+            <li><b>Tareas y Pruebas por puntos:</b> el sistema avisa si se pasa del máximo y saca la nota y el porcentaje.</li>
+            <li>Cada rubro muestra su avance, por ejemplo <b>"3 de 5 %"</b>.</li>
+            <li><b>Nota final con un decimal,</b> cuadro de notas por periodo y cierre de periodo.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/app-cotidiano.webp" alt="Pantalla de calificación de Cotidiano por niveles" loading="lazy"></figure>
+      </article>
+
+      <article class="panel" data-panel="asistencia">
+        <div class="panel-tx">
+          <h3>Pasar lista en segundos</h3>
+          <ul class="ck">
+            <li><b>Lista del día</b> con botones grandes: P · AI · T · E · J.</li>
+            <li><b>"Presentes" en un toque</b> para quienes aún no tienen marca, sin pisar las ausencias.</li>
+            <li><b>Matriz por rango de fechas,</b> por sección y materia.</li>
+            <li><b>Asistencia real en %</b> según el artículo 37 del Reglamento del MEP 2026, que alimenta el rubro de Asistencia.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/app-asistencia.webp" alt="Matriz de asistencia" loading="lazy"></figure>
+      </article>
+
+      <article class="panel" data-panel="seguimiento">
+        <div class="panel-tx">
+          <h3>Detecte a tiempo a quien se está quedando</h3>
+          <ul class="ck">
+            <li><b>Rendimiento por materia,</b> con la nota proyectada del periodo.</li>
+            <li><b>Radiografía del estudiante:</b> sus notas por rubro comparadas con el grupo, su asistencia real y su puesto.</li>
+            <li><b>Expediente</b> con todo el historial del estudiante.</li>
+            <li><b>Alertas tempranas:</b> pases de lista pendientes, ausentismo y riesgo por materia.</li>
+            <li><b>Pulso de la sección</b> y <b>Bitácora</b> de incidencias, individuales o grupales.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/app-alertas.webp" alt="Alertas tempranas" loading="lazy"></figure>
+      </article>
+
+      <article class="panel" data-panel="aula">
+        <div class="panel-tx">
+          <h3>Clases y tareas conectadas a la nota</h3>
+          <ul class="ck">
+            <li><b>Publique clases y tareas</b> con fecha de envío y fecha límite.</li>
+            <li><b>Cada tarea va ligada a un rubro:</b> el sistema controla el % disponible.</li>
+            <li>Las tarjetas avisan: "Vence en 2 días", "Vencida · 4 sin calificar".</li>
+            <li><b>Botón Recordar:</b> avisa a las familias de quienes aún no tienen nota.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/app-miaula.webp" alt="Mi Aula" loading="lazy"></figure>
+      </article>
+
+      <article class="panel" data-panel="informes">
+        <div class="panel-tx">
+          <h3>Informes listos, sin pasar datos a mano</h3>
+          <ul class="ck">
+            <li><b>Informe SEA</b> en PDF y en <b>Excel/CSV</b>.</li>
+            <li><b>Informe al Hogar</b> para cada familia.</li>
+            <li><b>PDF por periodo</b> y cuadro de notas.</li>
+            <li>Planeamiento y horarios por institución, sección y materia.</li>
+          </ul>
+        </div>
+        <figure class="shot"><img src="assets/app-sea.webp" alt="Informe SEA" loading="lazy"></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 · DONDE USTED ESTÉ ============ -->
+<section class="sec">
+  <div class="wrap dev-in">
+    <div class="phones" data-rv>
+      <img class="ph ph1" src="assets/movil-inicio.webp" alt="RegistraME en el celular: inicio" loading="lazy">
+      <img class="ph ph2" src="assets/movil-miaula.webp" alt="RegistraME en el celular: Mi Aula" loading="lazy">
+    </div>
+    <div data-rv>
+      <span class="kick">PC · celular · tablet</span>
+      <h2>Trabaje donde usted esté.</h2>
+      <p class="lead-s">No hay que instalar nada: entra desde el navegador y lo encuentra todo igual en cualquier dispositivo.</p>
+      <div class="mini-grid">
+        <div class="mini"><b>Barra inferior en el celular</b><span>Inicio, Asistencia, Mi Aula y Avisos a un toque.</span></div>
+        <div class="mini"><b>Campana de avisos</b><span>Pendientes del día sin ventanas insistentes.</span></div>
+        <div class="mini"><b>Modo oscuro</b><span>Descansa la vista en jornadas largas.</span></div>
+        <div class="mini"><b>Seguridad</b><span>Sesiones protegidas y registro de auditoría.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 · CÓMO FUNCIONA ============ -->
+<section class="sec sec-alt" id="como-funciona">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <span class="kick">Cómo funciona</span>
+      <h2>Tres pasos y está calificando.</h2>
+    </div>
+    <ol class="steps" data-rv>
+      <li><span>1</span><b>Pida su demo</b><p>Deje su nombre y correo. Le llega el acceso al instante.</p></li>
+      <li><span>2</span><b>Pruébelo 4 días</b><p>Con datos de ejemplo: pase lista, califique y genere informes.</p></li>
+      <li><span>3</span><b>Active su plan</b><p>Elija 1 año, 3 años o vitalicio y empiece con sus grupos reales.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 7 · VIDEOS Y GALERÍA ============ -->
+<section class="sec" id="videos">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <span class="kick">Véalo en acción</span>
+      <h2>Así se ve RegistraME por dentro.</h2>
+      <p>Pantallas reales de la plataforma, con datos de ejemplo.</p>
+    </div>
+    <div class="vids" data-rv>
+      <figure class="vid">
+        <video src="assets/video-recorrido-desde-la-PC-45s.mp4" poster="assets/poster-recorrido-desde-la-PC-45s.jpg" controls preload="none" playsinline></video>
+        <figcaption><b>Recorrido desde la PC</b><span>45 s · las 9 opciones del menú</span></figcaption>
+      </figure>
+      <figure class="vid">
+        <video src="assets/video-como-calificar-un-rubro-50s.mp4" poster="assets/poster-como-calificar-un-rubro-50s.jpg" controls preload="none" playsinline></video>
+        <figcaption><b>Cómo calificar un rubro</b><span>50 s · Cotidiano, Tareas y Pruebas</span></figcaption>
+      </figure>
+      <a class="vid vid-yt" href="https://www.youtube.com/watch?v=p-VClzvsoZ8" target="_blank" rel="noopener">
+        <span class="yt-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        <b>Video de presentación</b><span>Véalo en YouTube</span>
+      </a>
+    </div>
+    <div class="gal" data-rv>
+      <button class="g" data-full="assets/app-inicio.webp"><img src="assets/app-inicio.webp" alt="Inicio: mis secciones" loading="lazy"><span>Inicio</span></button>
+      <button class="g" data-full="assets/app-rubros.webp"><img src="assets/app-rubros.webp" alt="Rubros de evaluación" loading="lazy"><span>Rubros</span></button>
+      <button class="g" data-full="assets/app-tareas.webp"><img src="assets/app-tareas.webp" alt="Calificar tareas por puntos" loading="lazy"><span>Tareas por puntos</span></button>
+      <button class="g" data-full="assets/app-bitacora.webp"><img src="assets/app-bitacora.webp" alt="Bitácora" loading="lazy"><span>Bitácora</span></button>
+      <button class="g" data-full="assets/app-horarios.webp"><img src="assets/app-horarios.webp" alt="Horarios" loading="lazy"><span>Horarios</span></button>
+      <button class="g" data-full="assets/app-sea.webp"><img src="assets/app-sea.webp" alt="Informe SEA" loading="lazy"><span>Informe SEA</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 · PLANES ============ -->
+<section class="sec sec-alt" id="planes">
+  <div class="wrap">
+    <div class="head" data-rv>
+      <span class="kick">Planes</span>
+      <h2>Un plan para cada docente.</h2>
+      <p>Secciones y materias ilimitadas en todos los planes.</p>
+    </div>
+    <div class="plans" data-rv>
+      <div class="plan">
+        <h3>Demo</h3><div class="price">₡0<small>/ 4 días</small></div>
+        <ul><li>Acceso completo a la plataforma</li><li>Datos de ejemplo para probar</li><li>Sin tarjeta</li><li>Soporte por WhatsApp</li></ul>
+        <a class="btn btn-ghost" href="#solicitar">Probar gratis</a>
+      </div>
+      <div class="plan">
+        <h3>1 año</h3><div class="price">₡15.000<small>/ año</small></div>
+        <ul><li>Todas las funciones</li><li>Vigencia de 365 días renovable</li><li>Soporte prioritario</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/50671023115?text=Quiero%20activar%20el%20plan%20de%201%20a%C3%B1o%20de%20RegistraME" target="_blank" rel="noopener">Elegir 1 año</a>
+      </div>
+      <div class="plan plan-star">
+        <span class="badge">Recomendado</span>
+        <h3>3 años</h3><div class="price">₡30.000<small>/ 3 años</small></div>
+        <ul><li>Todo lo del plan de 1 año</li><li>Ahorro equivalente a 1 año</li><li>Actualizaciones incluidas</li><li>Capacitación inicial incluida</li></ul>
+        <a class="btn btn-pri" href="https://wa.me/50671023115?text=Quiero%20activar%20el%20plan%20de%203%20a%C3%B1os%20de%20RegistraME" target="_blank" rel="noopener">Elegir 3 años</a>
+      </div>
+      <div class="plan">
+        <h3>Vitalicio</h3><div class="price">₡75.000<small>pago único</small></div>
+        <ul><li>Licencia de por vida, sin renovaciones</li><li>Actualizaciones de la plataforma</li><li>Mejor valor a largo plazo</li></ul>
+        <a class="btn btn-ghost" href="https://wa.me/50671023115?text=Quiero%20activar%20el%20plan%20vitalicio%20de%20RegistraME" target="_blank" rel="noopener">Elegir vitalicio</a>
+      </div>
+    </div>
+    <p class="plans-note">¿Necesita un plan institucional o para varias instituciones? <a href="https://wa.me/50671023115?text=Quiero%20un%20plan%20institucional%20de%20RegistraME" target="_blank" rel="noopener">Escríbanos</a> y armamos una propuesta.</p>
+  </div>
+</section>
+
+<!-- ============ 9 · PREGUNTAS ============ -->
+<section class="sec" id="preguntas">
+  <div class="wrap narrow">
+    <div class="head" data-rv>
+      <span class="kick">Preguntas frecuentes</span>
+      <h2>Antes de empezar, lo más preguntado.</h2>
+    </div>
+    <div class="faq" data-rv>
+      <details><summary>¿Cómo obtengo la demo gratis?</summary><p>Llene el formulario de esta página con su nombre, correo y teléfono. Le llega a su correo un enlace personal para usar RegistraME durante 4 días con datos de ejemplo.</p></details>
+      <details><summary>¿Qué pasa al terminar el demo?</summary><p>El enlace se desactiva. Si decide quedarse, elige su plan y le creamos su cuenta definitiva conectada, lista para sus grupos reales.</p></details>
+      <details><summary>¿Necesito instalar algo?</summary><p>No. RegistraME funciona desde el navegador en la PC, el celular o la tablet.</p></details>
+      <details><summary>¿Sirve en el celular?</summary><p>Sí. Tiene una versión pensada para el celular: barra inferior, lista del día con botones grandes y ventanas cómodas para el dedo.</p></details>
+      <details><summary>¿Mis datos están seguros?</summary><p>Cada docente entra con su propio usuario, las sesiones están protegidas y queda registro de auditoría de los cambios.</p></details>
+      <details><summary>¿Puedo trabajar con varias instituciones?</summary><p>Sí. Puede tener varias instituciones, secciones y materias en la misma cuenta.</p></details>
+      <details><summary>¿Los informes sirven para el MEP?</summary><p>El Informe SEA sale en PDF y en Excel/CSV, y el Informe al Hogar en PDF, con el cálculo por rubros del Reglamento de Evaluación de los Aprendizajes.</p></details>
+      <details><summary>¿Qué pasa cuando vence mi plan?</summary><p>Le avisamos antes. Renueva por WhatsApp sin perder ningún dato.</p></details>
+      <details><summary>¿Cómo contacto al soporte?</summary><p>Por WhatsApp al 7102 3115 o al correo nelson.rmontalvan@gmail.com. Le atiende una persona, no un bot.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 · FORMULARIO ============ -->
+<section class="sec sec-brand" id="solicitar">
+  <div class="wrap form-in">
+    <div class="form-copy" data-rv>
+      <span class="kick kick-w">Demo gratis · 4 días</span>
+      <h2>Pruébelo hoy con datos de ejemplo.</h2>
+      <p>Deje sus datos y le enviamos al correo su enlace personal del demo. Sin tarjeta y sin compromiso.</p>
+      <ul class="ck ck-w">
+        <li>Todas las funciones habilitadas</li>
+        <li>Funciona en la PC, el celular y la tablet</li>
+        <li>Le acompañamos por WhatsApp si tiene dudas</li>
+      </ul>
+    </div>
+    <form class="lead-form" id="leadForm" novalidate data-rv>
+      <div class="fld"><label for="fNombre">Nombre completo</label><input id="fNombre" name="nombre" autocomplete="name" required placeholder="Ej.: María Fernanda Solano"></div>
+      <div class="fld"><label for="fCorreo">Correo electrónico</label><input id="fCorreo" name="correo" type="email" autocomplete="email" required placeholder="nombre@correo.com"></div>
+      <div class="fld-2">
+        <div class="fld"><label for="fTel">Teléfono</label><input id="fTel" name="telefono" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="8888 8888" maxlength="9"></div>
+        <div class="fld"><label for="fInt">Le interesa</label>
+          <select id="fInt" name="interes"><option>Demo gratis</option><option>Plan 1 año</option><option>Plan 3 años</option><option>Plan vitalicio</option><option>Solo información</option></select>
+        </div>
+      </div>
+      <div class="fld"><label for="fInst">Institución <small>(opcional)</small></label><input id="fInst" name="institucion" placeholder="Ej.: Liceo de Siquirres"></div>
+      <input class="hp" name="sitio" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="chk"><input type="checkbox" id="fOk" name="consentimiento" required> <span>Acepto que RegistraME guarde mis datos para enviarme el demo y contactarme. Puedo pedir que los eliminen cuando quiera.</span></label>
+      <button class="btn btn-pri btn-lg btn-full" type="submit" id="fBtn">Quiero mi demo gratis</button>
+      <p class="form-msg" id="fMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ 11 · CIERRE ============ -->
+<section class="sec cta-end">
+  <div class="wrap" data-rv>
+    <h2>Menos papeleo. Más aula.</h2>
+    <p>Lleve asistencia, notas e informes en un solo lugar, desde cualquier dispositivo.</p>
+    <div class="hero-cta center">
+      <a class="btn btn-pri btn-lg" href="#solicitar">Probar gratis 4 días</a>
+      <a class="btn btn-ghost btn-lg" href="https://wa.me/50671023115?text=Hola%20Ing.%20Nelson%2C%20quiero%20informaci%C3%B3n%20sobre%20RegistraME" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a href="#inicio" class="brand brand-w"><span class="brand-mk"><svg viewBox="0 0 24 24"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="brand-tx">Registra<b>ME</b></span></a>
+      <p>Seguimiento académico para docentes de Costa Rica.</p>
+    </div>
+    <div><h4>Producto</h4><a href="#funciones">Funciones</a><a href="#planes">Planes</a><a href="#videos">Videos</a><a href="https://registra-me.vercel.app" target="_blank" rel="noopener">Acceder a la plataforma</a></div>
+    <div><h4>Contacto</h4><a href="https://wa.me/50671023115" target="_blank" rel="noopener">WhatsApp 7102 3115</a><a href="mailto:nelson.rmontalvan@gmail.com">nelson.rmontalvan@gmail.com</a></div>
+  </div>
+  <div class="wrap foot-b">© 2026 RegistraME · Desarrollo de Soluciones en la Nube · Ing. Nelson Rodríguez Montalván</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50671023115?text=Hola%20Ing.%20Nelson%2C%20quiero%20informaci%C3%B3n%20sobre%20RegistraME" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+
+<div class="lb" id="lightbox" hidden><img alt=""><button aria-label="Cerrar">×</button></div>
+
+<script src="app.js"></script>
 </body>
 </html>
