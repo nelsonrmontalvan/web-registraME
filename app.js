@@ -3,9 +3,9 @@
   'use strict';
 
   /* ---- Configuración del formulario ----
-     LEADS_URL: URL de la implementación del Apps Script de solicitudes (etapa 2).
-     Mientras esté vacía, el formulario abre WhatsApp con los datos ya escritos. */
-  var LEADS_URL = '';
+     La URL del Apps Script del demo se pega en demo/config.js (la usan la landing y el demo).
+     Mientras no esté puesta, el formulario abre WhatsApp con los datos ya escritos. */
+  var LEADS_URL = (window.RM_DEMO_API && /^https:\/\/script\.google\.com\//.test(window.RM_DEMO_API)) ? window.RM_DEMO_API : '';
   var WHATSAPP = '50671023115';
   var DIAS_DEMO = 4;
 
